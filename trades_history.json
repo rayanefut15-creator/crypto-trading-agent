@@ -325,14 +325,14 @@
   },
   {
     "timestamp_ouverture": "2026-12-06T17:24:59.800101+00:00",
-    "timestamp_fermeture": null,
+    "timestamp_fermeture": "2026-12-08T17:04:40.312033+00:00",
     "prix_entree": 46609.0,
-    "prix_sortie": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duree_minutes": null,
+    "prix_sortie": 46372.0,
+    "pnl_usdt": -1.7934,
+    "pnl_pct": -0.61,
+    "duree_minutes": 2859.7,
     "score_sentiment": 6,
-    "raison_sortie": null,
-    "status": "open"
+    "raison_sortie": "trailing-stop",
+    "status": "closed"
   }
 ]
