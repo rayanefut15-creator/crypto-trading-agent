@@ -334,5 +334,17 @@
     "score_sentiment": 6,
     "raison_sortie": "trailing-stop",
     "status": "closed"
+  },
+  {
+    "timestamp_ouverture": "2026-12-19T12:40:55.445959+00:00",
+    "timestamp_fermeture": null,
+    "prix_entree": 47106.0,
+    "prix_sortie": null,
+    "pnl_usdt": null,
+    "pnl_pct": null,
+    "duree_minutes": null,
+    "score_sentiment": 6,
+    "raison_sortie": null,
+    "status": "open"
   }
 ]
