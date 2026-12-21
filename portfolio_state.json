@@ -1,12 +1,12 @@
 {
-  "usdt_disponible": 0.0,
-  "btc_en_stock": 0.006217610158394888,
-  "en_position": true,
-  "prix_achat_btc": 47106.0,
+  "usdt_disponible": 285.096688660167,
+  "btc_en_stock": 0.0,
+  "en_position": false,
+  "prix_achat_btc": 0.0,
   "prix_initial_bh": 76974.0,
-  "dernier_trade_timestamp": 1797684055.445815,
-  "dernier_trade_type": "ACHETER",
-  "trades_aujourd_hui": 0,
-  "date_trades": "2026-12-20",
-  "prix_max_depuis_achat": 47106.0
+  "dernier_trade_timestamp": 1797816922.5511072,
+  "dernier_trade_type": "VENDRE",
+  "trades_aujourd_hui": 1,
+  "date_trades": "2026-12-21",
+  "prix_max_depuis_achat": 0.0
 }
